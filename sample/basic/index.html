@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta name="google-site-verification" content="1bU7yXqmsnwM57BhSG9vTkV5gLtmIs-WQqaBRsu8-Dc" />
+  <meta name="naver-site-verification" content="1a16d04d5a9178d135cf3c80ac081a5ecd81d11d" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5VTZY9P51Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5VTZY9P51Z');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>예시식당 가게 소개 페이지 샘플 — FINDIER LAB 온라인 개업 패키지</title>
+  <meta name="description" content="22만 원 온라인 개업 패키지로 만들어지는 가게 소개 페이지 샘플입니다. 실제 가게가 아닌 예시입니다.">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="canonical" href="https://findierlab.com/sample/basic/">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+  <style>
+    :root{--black:#111;--offwhite:#F7F7F5;--line:#E2DFD9;--soft:#55524C;--muted:#6f6b64;--lime:#D3F45A;--purple:#5E47D6;--paper:#EDEBE5}
+    *{box-sizing:border-box;margin:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--black);background:#fff;line-height:1.65;word-break:keep-all;font-size:17px;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+    .notice{background:var(--black);color:#fff;font-size:.88rem;padding:10px 0;text-align:center}
+    .notice b{color:var(--lime)}
+    .hero{background:var(--offwhite);padding:44px 0 36px;border-bottom:1px solid var(--line)}
+    .tag{display:inline-block;background:var(--lime);font-weight:700;font-size:.82rem;padding:5px 12px;border-radius:99px;margin-bottom:16px}
+    h1{font-size:clamp(2rem,7vw,2.8rem);line-height:1.2;letter-spacing:-.03em;font-weight:800}
+    .lead{margin-top:14px;color:var(--soft);font-size:1.05rem}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+    .chips span{border:1px solid var(--black);border-radius:99px;padding:6px 14px;font-weight:600;font-size:.92rem;background:#fff}
+    .photo{margin-top:26px;aspect-ratio:16/10;border-radius:20px;background:var(--paper);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:.92rem;padding:20px}
+    section{padding:44px 0;border-bottom:1px solid var(--line)}
+    h2{font-size:1.45rem;letter-spacing:-.02em;margin-bottom:18px;font-weight:800}
+    .news{background:var(--lime);border-radius:18px;padding:20px 22px}
+    .news small{font-weight:700;font-size:.8rem;background:var(--black);color:#fff;border-radius:99px;padding:3px 10px}
+    .news p{margin-top:10px;font-weight:600}
+    dl{display:grid;grid-template-columns:96px 1fr;gap:0;border-top:1px solid var(--black)}
+    dt,dd{padding:14px 0;border-bottom:1px solid var(--line)}
+    dt{font-weight:700}
+    .menu li{list-style:none;display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+    .menu b{white-space:nowrap}
+    .menu small{display:block;color:var(--muted);font-size:.88rem}
+    details{border-bottom:1px solid var(--line);padding:16px 0}
+    summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";font-size:1.3rem;line-height:1.2}
+    details[open] summary::after{content:"–"}
+    details p{margin-top:10px;color:var(--soft)}
+    .map{aspect-ratio:16/9;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.92rem;text-align:center;padding:16px}
+    .explain{background:var(--black);color:#fff;border:0;padding:52px 0}
+    .explain h2{color:#fff}
+    .explain .sub{color:#cfcbc2;margin-bottom:22px}
+    .steps{display:grid;gap:12px}
+    .step{background:#1f1f1f;border-radius:16px;padding:18px 20px}
+    .step b{color:var(--lime)}
+    .step p{color:#d8d4cb;font-size:.95rem;margin-top:4px}
+    .price{margin-top:26px;background:var(--lime);color:var(--black);border-radius:20px;padding:24px}
+    .price strong{font-size:2.2rem;letter-spacing:-.03em}
+    .price p{margin-top:6px;font-size:.95rem}
+    .fine{font-size:.82rem;color:#a9a59c;margin-top:18px}
+    .bar{position:fixed;left:0;right:0;bottom:0;background:var(--black);padding:12px 16px calc(12px + env(safe-area-inset-bottom));z-index:10}
+    .bar .wrap{display:flex;gap:10px;padding:0}
+    .bar a{flex:1;text-align:center;text-decoration:none;font-weight:800;border-radius:12px;padding:14px 10px;min-height:48px}
+    .bar .call{background:var(--lime);color:var(--black)}
+    .bar .web{background:#2b2b2b;color:#fff}
+    footer{padding:30px 0 20px;color:var(--muted);font-size:.85rem}
+    @media(min-width:700px){body{font-size:18px}.hero{padding:64px 0 48px}}
+    .crawl{background:#fff}
+    .crawl .sub{color:var(--soft);margin-bottom:18px}
+    .check{list-style:none;padding:0;display:grid;gap:10px}
+    .check li{display:flex;gap:12px;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+    .check i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--lime);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:.85rem}
+    .check b{display:block}.check span{color:var(--soft);font-size:.93rem}
+    details.code{border:1px solid var(--black);border-radius:14px;padding:14px 16px;margin-top:16px}
+    details.code pre{margin-top:12px;background:#111;color:#d3f45a;border-radius:10px;padding:14px;overflow-x:auto;font-size:.78rem;line-height:1.5}
+    .crawl .caveat{margin-top:16px;font-size:.85rem;color:var(--muted)}
+  </style>
+  <script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Restaurant", "name": "예시식당 (샘플)", "address": {"@type": "PostalAddress", "addressRegion": "경상남도", "addressLocality": "양산시", "streetAddress": "○○로 00 (예시 주소)"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "21:00"}], "servesCuisine": "한식", "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "전용 주차장", "value": true}, {"@type": "LocationFeatureSpecification", "name": "유아의자", "value": true}], "acceptsReservations": true}
+  </script>
+  <script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "주차할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "가게 앞에 전용 주차장이 10대 있습니다. 점심시간에는 자리가 빨리 차니 일찍 오시면 편합니다."}}, {"@type": "Question", "name": "아이 의자가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "유아의자가 3개 있습니다. 필요하시면 예약할 때 말씀해 주세요."}}, {"@type": "Question", "name": "쉬는 날은 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "매주 월요일에 쉽니다. 임시 휴무는 이번 주 소식에 먼저 알려드립니다."}}, {"@type": "Question", "name": "예약하고 가야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "2~3명은 예약 없이 오셔도 됩니다. 4명 이상은 전화로 예약해 주세요."}}]}
+  </script>
+</head>
+<body>
+<div class="notice"><div class="wrap"><b>샘플 페이지</b> · 22만 원 온라인 개업 패키지로 만들어지는 가게 페이지의 예시입니다. 실제 가게가 아닙니다. · <a href="../index.html" style="color:#D3F45A">샘플 목록</a></div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">경남 양산 · 한식</span>
+    <h1>예시식당</h1>
+    <p class="lead">아이와 함께 와도 편한 집밥 한 끼. 전용 주차장이 있고, 유아의자와 아이 메뉴를 준비했습니다.</p>
+    <div class="chips"><span>전용 주차장</span><span>유아의자</span><span>아이 메뉴</span><span>예약 가능</span></div>
+    <div class="photo">사진 자리<br>사장님 가게에 직접 찾아가 찍은 사진이 들어갑니다</div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="news">
+      <small>이번 주 소식</small>
+      <p>이번 주는 일요일에 쉽니다. 대표 메뉴 가격이 11,000원으로 바뀌었습니다.</p>
+    </div>
+    <p style="margin-top:10px;font-size:.85rem;color:var(--muted)">바뀌는 소식은 가게 블로그에 올리고, 이 페이지에서는 바뀌지 않는 기본 정보를 안내합니다. (예시)</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>가게 정보</h2>
+    <dl>
+      <dt>영업시간</dt><dd>11:00 – 21:00 (브레이크타임 15:00 – 17:00)</dd>
+      <dt>휴무</dt><dd>매주 월요일</dd>
+      <dt>주차</dt><dd>가게 앞 전용 주차장 10대</dd>
+      <dt>예약</dt><dd>전화로 가능합니다. 4명 이상은 예약을 권해드립니다.</dd>
+      <dt>아이 동반</dt><dd>유아의자 3개, 아이 메뉴 있음</dd>
+      <dt>주소</dt><dd>경남 양산시 ○○로 00 (예시 주소)</dd>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>대표 메뉴</h2>
+    <ul class="menu" style="padding:0">
+      <li><span>된장찌개 정식<small>반찬 5가지, 공기밥 포함</small></span><b>11,000원</b></li>
+      <li><span>제육볶음 정식<small>반찬 5가지, 공기밥 포함</small></span><b>12,000원</b></li>
+      <li><span>아이 정식<small>순한 맛, 유아의자 이용 가능</small></span><b>7,000원</b></li>
+    </ul>
+    <p style="margin-top:10px;font-size:.85rem;color:var(--muted)">메뉴와 가격은 모두 예시입니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>주차할 수 있나요?</summary><p>가게 앞에 전용 주차장이 10대 있습니다. 점심시간에는 자리가 빨리 차니 일찍 오시면 편합니다.</p></details>
+    <details><summary>아이 의자가 있나요?</summary><p>유아의자가 3개 있습니다. 필요하시면 예약할 때 말씀해 주세요.</p></details>
+    <details><summary>쉬는 날은 언제인가요?</summary><p>매주 월요일에 쉽니다. 임시 휴무는 이번 주 소식에 먼저 알려드립니다.</p></details>
+    <details><summary>예약하고 가야 하나요?</summary><p>2~3명은 예약 없이 오셔도 됩니다. 4명 이상은 전화로 예약해 주세요.</p></details>
+    <p style="margin-top:12px;font-size:.85rem;color:var(--muted)">손님이 AI에 자주 묻는 질문을 이렇게 질문과 답 형식으로 정리합니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>찾아오는 길</h2>
+    <div class="map">지도 자리<br>네이버·구글 지도와 같은 주소·전화번호·운영시간으로 맞춰 등록합니다</div>
+  </div>
+</section>
+
+<section class="crawl">
+  <div class="wrap">
+    <h2>화면 뒤에서 하는 일: AI가 읽을 수 있는 환경</h2>
+    <p class="sub">손님에게 보이는 페이지와 별개로, 검색엔진과 AI 크롤러가 이 가게 정보를 정확히 읽어 갈 수 있게 정비합니다.</p>
+    <ul class="check">
+      <li><i>1</i><div><b>글자로 된 본문</b><span>메뉴·시간·주차 정보를 사진이 아니라 글자로 넣어, 크롤러가 그대로 읽을 수 있습니다.</span></div></li>
+      <li><i>2</i><div><b>구조화 정보</b><span>가게 이름, 주소, 영업시간, 휴무, 주차를 기계가 읽는 형식으로 따로 기록합니다. 아래에서 실제 코드를 볼 수 있습니다.</span></div></li>
+      <li><i>3</i><div><b>질문과 답 형식</b><span>손님이 AI에 물을 만한 질문(주차, 휴무, 예약)을 질문과 답으로 정리합니다.</span></div></li>
+      <li><i>4</i><div><b>같은 정보로 맞추기</b><span>홈페이지, 네이버·구글 지도, 블로그의 이름·주소·전화번호·시간을 서로 똑같이 맞춥니다.</span></div></li>
+      <li><i>5</i><div><b>크롤러가 들어올 수 있는 길</b><span>사이트맵을 만들고, 크롤러를 막는 설정이 없는지 확인합니다.</span></div></li>
+    </ul>
+    <details class="code"><summary>크롤러가 읽는 구조화 정보 보기 (예시)</summary>
+<pre>{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "예시식당 (샘플)",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "경상남도",
+    "addressLocality": "양산시",
+    "streetAddress": "○○로 00 (예시 주소)"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "21:00"
+    }
+  ],
+  "servesCuisine": "한식",
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "전용 주차장",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "유아의자",
+      "value": true
+    }
+  ],
+  "acceptsReservations": true
+}</pre></details>
+    <p class="caveat">이 작업은 AI와 검색엔진이 정보를 정확히 읽을 수 있게 하는 환경 정비입니다. AI의 추천이나 검색 순위는 AI와 검색엔진이 정하며, 보장할 수 없습니다.</p>
+  </div>
+</section>
+
+<section class="explain">
+  <div class="wrap">
+    <h2>우리 가게도, 이렇게 만들어 드립니다</h2>
+    <p class="sub">이 페이지는 샘플입니다. 온라인 개업 패키지에는 아래가 들어갑니다.</p>
+    <div class="steps">
+      <div class="step"><b>01 홈페이지</b><p>가게에 직접 찾아가 사진을 찍고, 메뉴·수업 안내와 찾아오는 길을 한 페이지에 담습니다.</p></div>
+      <div class="step"><b>02 지도</b><p>주소·전화번호·운영시간을 정리해 네이버·구글 지도에 등록합니다.</p></div>
+      <div class="step"><b>03 블로그</b><p>주차·운영시간·예약처럼 손님이 AI에 물어볼 내용을 담은 글 1건을 작성합니다.</p></div>
+    </div>
+    <div class="price">
+      <strong>22만 원</strong>
+      <p>부가세 포함 · 한 번 결제 · 월 관리비 없음 · 가게 전용 QR코드 포함</p>
+      <p><b>사장님은 30분 인터뷰만.</b> 7일 안에 가게 홈페이지를 열어드립니다.</p>
+    </div>
+    <p class="fine">지도 등록은 네이버·구글 심사에 따라 기간이 달라질 수 있습니다. AI 추천 및 검색 순위는 보장되지 않습니다.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">파인디어랩 박지민 대표 · 경남 양산에서 직접 찾아가는 AI 마케팅 · <a href="https://findierlab.com/">findierlab.com</a></div>
+</footer>
+
+<div class="bar">
+  <div class="wrap">
+    <a class="call" href="tel:01074520080">전화·문자 문의</a>
+    <a class="web" href="https://findierlab.com/contact/">온라인 문의</a>
+  </div>
+</div>
+</body>
+</html>
