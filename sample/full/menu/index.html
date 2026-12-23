@@ -12,51 +12,66 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>메뉴 — 예시식당 샘플</title>
-  <meta name="description" content="정식, 단품, 아이 메뉴와 가격 안내. 샘플 페이지입니다.">
+  <title>메뉴 — 예시카페 샘플</title>
+  <meta name="description" content="커피, 디저트, 논커피 메뉴와 가격. 샘플 페이지입니다.">
   <meta name="robots" content="noindex,nofollow">
   <link rel="canonical" href="https://findierlab.com/sample/full/menu/">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="../../s.css?v=20261222">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap">
+  <style>
+:root{--g:#1E3A2F;--g2:#2A4C3E;--iv:#F3EEE3;--ink:#1d2a24;--mut:#6a766f;--gold:#C2A06A;--ln:#d9d2c2}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Pretendard,-apple-system,sans-serif;color:var(--ink);background:var(--iv);line-height:1.8;word-break:keep-all;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 24px}
+.strip{background:#101a15;color:#cfd8d2;font-size:.78rem;text-align:center;padding:7px 12px}.strip a{color:#cfd8d2}
+header.h{background:var(--iv);border-bottom:1px solid var(--ln);text-align:center;padding:20px 0 0}
+.logo{font-family:'Noto Serif KR',serif;font-weight:700;font-size:1.7rem;letter-spacing:.12em;text-decoration:none;color:var(--g)}
+.sm{display:block;font-size:.68rem;letter-spacing:.3em;color:var(--mut);margin-top:2px}
+nav{display:flex;justify-content:center;gap:clamp(14px,5vw,40px);padding:16px 0;flex-wrap:wrap}
+nav a{font-size:.92rem;text-decoration:none;letter-spacing:.06em;color:var(--mut);padding-bottom:3px;border-bottom:1px solid transparent}
+nav a[aria-current]{color:var(--g);border-color:var(--g);font-weight:700}
+.hero{background:var(--g);color:var(--iv);padding:clamp(60px,12vw,130px) 0;text-align:center}
+.hero small{letter-spacing:.35em;color:var(--gold);font-size:.74rem}
+.hero h1{font-family:'Noto Serif KR',serif;font-weight:500;font-size:clamp(2.3rem,8vw,4.6rem);line-height:1.25;margin:18px 0;letter-spacing:-.01em}
+.hero p{max-width:30em;margin:0 auto;color:#d6dcd6}
+.btn{display:inline-block;margin-top:28px;border:1px solid var(--gold);color:var(--iv);text-decoration:none;padding:13px 30px;letter-spacing:.08em;font-size:.9rem}
+.btn:hover{background:var(--gold);color:var(--g)}
+.ph{background:linear-gradient(135deg,#cfc6b0,#b9ae93);min-height:260px;display:flex;align-items:flex-end;padding:16px;color:#4a4636;font-size:.82rem}
+.sec{padding:clamp(54px,9vw,100px) 0}.sec.dk{background:var(--g2);color:var(--iv)}
+.sec h2{font-family:'Noto Serif KR',serif;font-weight:500;font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.35;margin-bottom:22px}
+.cap{letter-spacing:.3em;font-size:.72rem;color:var(--gold);display:block;margin-bottom:10px}
+.cols{display:grid;gap:30px}.cols.three{gap:36px}
+.sig h3{font-family:'Noto Serif KR',serif;font-weight:500;font-size:1.25rem;margin:12px 0 4px}.sig p{color:var(--mut);font-size:.95rem}.sig b{color:var(--g)}
+.quote{font-family:'Noto Serif KR',serif;font-size:clamp(1.35rem,3.6vw,2rem);line-height:1.6;max-width:22em;margin:0 auto;text-align:center}
+.mn{list-style:none;padding:0}.mn li{display:flex;align-items:baseline;gap:10px;padding:13px 0}.mn li span{font-weight:600}.mn li i{flex:1;border-bottom:1px dotted #a99f88;transform:translateY(-4px)}.mn li small{display:block;color:var(--mut);font-weight:400;font-size:.85rem}
+.mn li b{font-family:'Noto Serif KR',serif;color:var(--g)}
+dl{display:grid;grid-template-columns:90px 1fr;border-top:1px solid var(--ln)}dt,dd{padding:14px 0;border-bottom:1px solid var(--ln)}dt{color:var(--mut);font-size:.9rem;letter-spacing:.05em}
+details{border-bottom:1px solid var(--ln);padding:16px 0}summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--gold)}details[open] summary::after{content:"–"}details p{margin-top:8px;color:var(--mut)}
+.map{height:260px;background:#e4dcc9;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mut);font-size:.9rem;padding:16px}
+.note{font-size:.82rem;color:var(--mut);margin-top:10px}
+footer{background:#101a15;color:#aab5ae;text-align:center;padding:36px 20px;font-size:.82rem;letter-spacing:.05em}
+@media(min-width:800px){.cols.three{grid-template-columns:repeat(3,1fr)}.cols.two{grid-template-columns:1fr 1fr;align-items:center}body{font-size:18px}}
+</style>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Menu", "name": "예시식당 메뉴 (샘플)", "hasMenuSection": [{"@type": "MenuSection", "name": "정식", "hasMenuItem": [{"@type": "MenuItem", "name": "된장찌개 정식", "offers": {"@type": "Offer", "price": "11000", "priceCurrency": "KRW"}}, {"@type": "MenuItem", "name": "제육볶음 정식", "offers": {"@type": "Offer", "price": "12000", "priceCurrency": "KRW"}}, {"@type": "MenuItem", "name": "생선구이 정식", "offers": {"@type": "Offer", "price": "13000", "priceCurrency": "KRW"}}]}, {"@type": "MenuSection", "name": "아이 메뉴", "hasMenuItem": [{"@type": "MenuItem", "name": "아이 정식", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "KRW"}}]}]}
+{"@context": "https://schema.org", "@type": "Menu", "name": "예시카페 메뉴 (샘플)", "hasMenuSection": [{"@type": "MenuSection", "name": "커피", "hasMenuItem": [{"@type": "MenuItem", "name": "아메리카노", "offers": {"@type": "Offer", "price": "4500", "priceCurrency": "KRW"}}, {"@type": "MenuItem", "name": "카페라떼", "offers": {"@type": "Offer", "price": "5500", "priceCurrency": "KRW"}}, {"@type": "MenuItem", "name": "핸드드립", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "KRW"}}, {"@type": "MenuItem", "name": "바닐라 크림 라떼", "offers": {"@type": "Offer", "price": "5800", "priceCurrency": "KRW"}}]}, {"@type": "MenuSection", "name": "디저트", "hasMenuItem": [{"@type": "MenuItem", "name": "구움 과자 세트", "offers": {"@type": "Offer", "price": "6500", "priceCurrency": "KRW"}}, {"@type": "MenuItem", "name": "치즈 케이크", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "KRW"}}, {"@type": "MenuItem", "name": "스콘", "offers": {"@type": "Offer", "price": "4000", "priceCurrency": "KRW"}}]}]}
   </script>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "아이가 먹을 수 있는 메뉴가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "순한 맛 아이 정식(7,000원)이 있습니다. 유아의자도 3개 준비되어 있습니다."}}, {"@type": "Question", "name": "포장이 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "정식은 포장이 어렵고, 단품 메뉴는 포장할 수 있습니다. 전화로 미리 주문하시면 기다리지 않으셔도 됩니다."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "디카페인으로 바꿀 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "모든 커피 메뉴를 디카페인 원두로 바꿀 수 있습니다. 500원이 추가됩니다. (예시)"}}, {"@type": "Question", "name": "원두를 따로 살 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 200g 소포장을 판매합니다. 분쇄 방법을 말씀해 주세요. (예시)"}}]}
   </script>
 </head>
-<body>
-<div class="notice"><div class="wrap"><b>샘플</b> · 55만 원 홈페이지형(4페이지) 예시입니다. 실제 가게가 아닙니다. · <a href="../../index.html">샘플 목록</a></div></div>
-<header class="top"><div class="wrap"><a class="logo" href="../index.html">예시식당</a><nav aria-label="주요 메뉴"><a href="../index.html">홈</a><a href="../brand/index.html">브랜드</a><a href="../menu/index.html" aria-current="page">메뉴</a><a href="../directions/index.html">찾아오는 길</a></nav></div></header>
-<section class="hero"><div class="wrap">
-  <span class="tag">메뉴</span><h1>오늘의 메뉴</h1>
-  <p class="lead">정식은 반찬 5가지와 공기밥이 함께 나옵니다. 메뉴와 가격은 모두 예시입니다.</p>
+<body class="cafe">
+<div class="strip">샘플 페이지 · 실제 가게가 아닙니다 · <a href="../../index.html">← 샘플 목록</a></div>
+<header class="h"><a class="logo" href="../index.html">예시카페<span class="sm">YANGSAN · SAMPLE</span></a><nav aria-label="주요 메뉴"><a href="../index.html">HOME</a><a href="../brand/index.html">BRAND</a><a href="../menu/index.html" aria-current="page">MENU</a><a href="../directions/index.html">VISIT</a></nav></header>
+<section class="hero"><div class="w"><small>MENU</small><h1>오늘의 메뉴</h1><p>메뉴와 가격은 모두 예시입니다.</p></div></section>
+<section class="sec"><div class="w"><div class="cols two" style="align-items:start">
+  <div><span class="cap">COFFEE</span><ul class="mn"><li><span>아메리카노</span><i></i><b>4,500</b></li><li><span>카페라떼</span><i></i><b>5,500</b></li><li><span>핸드드립<small>원두는 매주 바뀝니다</small></span><i></i><b>7,000</b></li><li><span>바닐라 크림 라떼</span><i></i><b>5,800</b></li></ul></div>
+  <div><span class="cap">DESSERT</span><ul class="mn"><li><span>구움 과자 세트</span><i></i><b>6,500</b></li><li><span>치즈 케이크</span><i></i><b>7,000</b></li><li><span>스콘</span><i></i><b>4,000</b></li></ul>
+  <span class="cap" style="margin-top:26px">NON-COFFEE</span><ul class="mn"><li><span>자몽 에이드</span><i></i><b>5,800</b></li><li><span>밀크티</span><i></i><b>5,500</b></li></ul></div></div>
+  <p class="note">알레르기 정보는 주문 전에 말씀해 주세요. (예시)</p></div></section>
+<section class="sec dk"><div class="w"><span class="cap">FAQ</span><h2>메뉴 관련 질문</h2>
+    <details><summary>디카페인으로 바꿀 수 있나요?</summary><p>모든 커피 메뉴를 디카페인 원두로 바꿀 수 있습니다. 500원이 추가됩니다. (예시)</p></details>
+    <details><summary>원두를 따로 살 수 있나요?</summary><p>네, 200g 소포장을 판매합니다. 분쇄 방법을 말씀해 주세요. (예시)</p></details>
 </div></section>
-<section><div class="wrap narrow">
-  <h2>정식</h2>
-  <ul class="menu">
-    <li><span>된장찌개 정식<small>두부, 애호박, 버섯</small></span><b>11,000원</b></li>
-    <li><span>제육볶음 정식<small>매운 정도 조절 가능</small></span><b>12,000원</b></li>
-    <li><span>생선구이 정식<small>그날 들어온 생선으로 준비</small></span><b>13,000원</b></li>
-  </ul>
-  <h2 style="margin-top:34px">단품</h2>
-  <ul class="menu">
-    <li><span>김치전<small>포장 가능</small></span><b>9,000원</b></li>
-    <li><span>계란말이<small>포장 가능</small></span><b>8,000원</b></li>
-  </ul>
-  <h2 style="margin-top:34px">아이 메뉴</h2>
-  <ul class="menu"><li><span>아이 정식<small>순한 맛, 유아의자 이용 가능</small></span><b>7,000원</b></li></ul>
-  <p class="note">알레르기 정보는 주문 전에 말씀해 주세요. (예시)</p>
-</div></section>
-<section><div class="wrap narrow">
-  <h2>메뉴 관련 질문</h2>
-    <details><summary>아이가 먹을 수 있는 메뉴가 있나요?</summary><p>순한 맛 아이 정식(7,000원)이 있습니다. 유아의자도 3개 준비되어 있습니다.</p></details>
-    <details><summary>포장이 되나요?</summary><p>정식은 포장이 어렵고, 단품 메뉴는 포장할 수 있습니다. 전화로 미리 주문하시면 기다리지 않으셔도 됩니다.</p></details>
-</div></section>
-<footer><div class="wrap">예시식당 샘플 · 파인디어랩 박지민 대표 · <a href="https://findierlab.com/">findierlab.com</a></div></footer>
-<div class="bar"><div class="wrap">
-  <a class="call" href="tel:01074520080">전화·문자 문의</a>
-  <a class="web" href="https://findierlab.com/contact/">온라인 문의</a>
-</div></div>
+<footer>예시카페 샘플 · 경남 양산시 △△길 00 (예시 주소) · 실제 가게가 아닙니다</footer>
 </body>
 </html>
