@@ -50,6 +50,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="../css/style.css?v=20261008f">
+  <link rel="stylesheet" href="../css/coaching.css?v=20261231a">
 </head>
 <body>
 <header id="nav">
@@ -95,6 +96,16 @@
           <a href="../contact/">문의하기</a>
         </div>
       </li>
+      <li class="nav-dropdown">
+        <a href="../coaching/">1:1 코칭</a>
+        <div class="nav-dropdown-panel">
+          <a href="../coaching/#fields">교육 분야</a>
+          <a href="../coaching/#pricing">교육비 안내</a>
+          <a href="../coaching/#process">진행 과정</a>
+          <a href="../coaching/#faq">자주 묻는 질문</a>
+          <a href="../contact/?type=coaching">문의하기</a>
+        </div>
+      </li>
       <li><a href="../blog/">블로그</a></li>
       <li><a href="../guides/">무료자료</a></li>
     </ul>
@@ -110,6 +121,7 @@
   <a href="../for-business/" class="mob-link">사업자</a>
   <a href="../creator/" class="mob-link">크리에이터</a>
   <a href="../education/" class="mob-link">강의·컨설팅</a>
+  <a href="../coaching/" class="mob-link">1:1 코칭</a>
   <a href="../blog/" class="mob-link">블로그</a>
   <a href="../guides/" class="mob-link">무료자료</a>
   <a href="../contact/" class="btn btn-primary mob-cta">상담하기 →</a>
@@ -152,6 +164,10 @@
         <button type="button" class="type-choice" data-type="lecture">
           <span class="type-choice-title">강의 의뢰하기</span>
           <span class="type-choice-desc">기관·단체 교육을 의뢰하고 싶다면</span>
+        </button>
+        <button type="button" class="type-choice" data-type="coaching">
+          <span class="type-choice-title">1:1 코칭 문의하기</span>
+          <span class="type-choice-desc">내 사업·업무에 맞춰 직접 배우고 싶다면</span>
         </button>
         <button type="button" class="type-choice" data-type="creator">
           <span class="type-choice-title">크리에이터 지원하기</span>
@@ -205,6 +221,10 @@
               <label>지금 가장 큰 고민 <span class="opt">(선택)</span></label>
               <textarea name="message" placeholder="지금 어디서 막혀있는지 자유롭게 적어주세요."></textarea>
             </div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
             <button type="submit" class="submit-btn">생각 보내기</button>
           </form>
 
@@ -235,6 +255,10 @@
             <div class="field"><label>희망 일정 <span class="opt">(선택)</span></label><input type="text" name="희망 일정" placeholder="예) 11월 중, 2시간"></div>
             <div class="field"><label>예산 <span class="opt">(선택)</span></label><input type="text" name="예산" placeholder="예: 기관 기준 / 30만원 내외 / 협의 가능"></div>
             <div class="field"><label>문의 내용</label><textarea name="message" placeholder="교육 대상과 필요한 내용을 편하게 적어주세요." required></textarea></div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
             <button type="submit" class="submit-btn">문의 보내기</button>
           </form>
 
@@ -260,6 +284,10 @@
             </div>
             <div class="field"><label>예산 <span class="opt">(선택)</span></label><input type="text" name="예산" placeholder="예산"></div>
             <div class="field"><label>문의 내용</label><textarea name="message" placeholder="지금 가장 막히는 부분을 편하게 적어주세요." required></textarea></div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
             <button type="submit" class="submit-btn">문의 보내기</button>
           </form>
 
@@ -284,6 +312,10 @@
             </div>
             <div class="field"><label>예산 <span class="opt">(선택)</span></label><input type="text" name="예산" placeholder="예산"></div>
             <div class="field"><label>문의 내용</label><textarea name="message" placeholder="AI로 해결하거나 줄이고 싶은 업무를 적어주세요." required></textarea></div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
             <button type="submit" class="submit-btn">문의 보내기</button>
           </form>
 
@@ -315,6 +347,10 @@
             </div>
             <div class="field"><label>예산 <span class="opt">(선택)</span></label><input type="text" name="예산" placeholder="예산"></div>
             <div class="field"><label>문의 내용</label><textarea name="message" placeholder="현재 고민과 맡기고 싶은 업무를 편하게 적어주세요." required></textarea></div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
             <button type="submit" class="submit-btn">문의 보내기</button>
           </form>
 
@@ -338,6 +374,10 @@
             <div class="field"><label>희망 일정 <span class="opt">(선택)</span></label><input type="text" name="희망 일정" placeholder="희망 일정"></div>
             <div class="field"><label>참고 파일 <span class="opt">(선택)</span></label><input type="file" name="attachment"></div>
             <div class="field"><label>문의 내용</label><textarea name="message" placeholder="필요한 결과물과 참고사항을 편하게 적어주세요." required></textarea></div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
             <button type="submit" class="submit-btn">문의 보내기</button>
           </form>
 
@@ -360,7 +400,34 @@
             </div>
             <div class="field"><label>블로그·SNS 링크 <span class="opt">(선택)</span></label><input type="text" name="블로그·SNS 링크" placeholder="운영 중인 채널이 있으면 남겨주세요"></div>
             <div class="field"><label>지원 동기</label><textarea name="message" placeholder="크리에이터로 활동하고 싶은 이유를 편하게 적어주세요." required></textarea></div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
             <button type="submit" class="submit-btn">크리에이터 지원하기</button>
+          </form>
+
+          <!-- 1:1 COACHING -->
+          <form id="form-coaching" class="contact-variant-form" style="display:none;" data-need="희망 교육 분야,현재 활용 수준" novalidate>
+            <input type="hidden" name="_subject" value="FINDIER LAB 1:1 코칭 문의">
+            <div class="field"><label>이름</label><input type="text" name="name" placeholder="이름" required></div>
+            <div class="field"><label>연락처</label><input type="text" name="contact" placeholder="010-0000-0000" required></div>
+            <div class="field"><label>업종 또는 직업</label><input type="text" name="업종 또는 직업" placeholder="예) 카페 운영, 학원 원장, 직장인, 프리랜서" required></div>
+            <div class="field">
+              <label>희망 교육 분야 <span class="opt">(복수 선택 가능)</span></label>
+              <div class="opt-group" data-name="희망 교육 분야"><label class="pick"><input type="checkbox" name="희망 교육 분야" value="영상 편집 코칭" data-join> 영상 편집 코칭</label><label class="pick"><input type="checkbox" name="희망 교육 분야" value="AI 실무 코칭" data-join> AI 실무 코칭</label><label class="pick"><input type="checkbox" name="희망 교육 분야" value="SNS 마케팅 코칭" data-join> SNS 마케팅 코칭</label><label class="pick"><input type="checkbox" name="희망 교육 분야" value="소상공인 마케팅 코칭" data-join> 소상공인 마케팅 코칭</label></div>
+            </div>
+            <div class="field">
+              <label>현재 활용 수준</label>
+              <div class="opt-group" data-name="현재 활용 수준"><label class="pick"><input type="radio" name="현재 활용 수준" value="입문"> 입문</label><label class="pick"><input type="radio" name="현재 활용 수준" value="기초"> 기초</label><label class="pick"><input type="radio" name="현재 활용 수준" value="중급 이상"> 중급 이상</label></div>
+            </div>
+            <div class="field"><label>희망 교육 일정 <span class="opt">(선택)</span></label><input type="text" name="희망 교육 일정" placeholder="예) 1월 중 평일 오후, 2시간"></div>
+            <div class="field"><label>배우고 싶은 내용</label><textarea name="message" placeholder="내 사업이나 업무에서 만들고 싶은 결과물, 막혀 있는 부분을 편하게 적어주세요." required></textarea></div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
+            <button type="submit" class="submit-btn">1:1 코칭 문의 보내기</button>
           </form>
 
           <!-- AI SEARCH PACKAGE -->
@@ -383,6 +450,10 @@
             </div>
             <div class="field"><label>채널 URL <span class="opt">(선택)</span></label><input type="text" name="채널 URL" placeholder="홈페이지·플레이스 등 있으시면 남겨주세요"></div>
             <div class="field"><label>문의 내용</label><textarea name="message" placeholder="지금 상황과 궁금한 점을 편하게 적어주세요." required></textarea></div>
+            <div class="field consent">
+              <label class="consent-row"><input type="checkbox" name="개인정보 수집·이용 동의" value="동의함" required> <span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+              <p class="consent-detail">수집 항목: 이름, 연락처, 문의 내용 및 양식에 입력한 항목 · 이용 목적: 문의 확인과 상담 연락 · 보유 기간: 접수일로부터 1년 후 파기 · 동의를 거부할 수 있으나, 거부하면 양식으로 문의를 접수할 수 없습니다. <a href="../privacy/" target="_blank" rel="noopener">개인정보처리방침 보기</a></p>
+            </div>
             <button type="submit" class="submit-btn">상담 신청하기</button>
           </form>
 
@@ -410,6 +481,7 @@
         <a href="../for-business/">마케팅 실무 운영</a>
         <a href="../creator/">지역 크리에이터</a>
         <a href="../education/">강의·컨설팅</a>
+        <a href="../coaching/">1:1 코칭</a>
       </div>
       <div class="footer-simple-col">
         <span class="footer-simple-title">Company</span>
@@ -436,6 +508,7 @@
       경상남도 양산시 명곡로 321, 3층 2308호 (명곡동, 동원과학기술대학교 창업보육센터)<br>
       영업시간 월~금 10:00–18:00 (토·일·공휴일 휴무)<br>
       외부 강의 일정이 많아 방문시 사전 예약 필수입니다.<br>
+      <a href="../privacy/" style="text-decoration:underline;">개인정보처리방침</a><br>
       © 2026 FINDIER LAB. 모든 권리 보유.
     </p>
   </div>
@@ -480,12 +553,37 @@ var CONTACT_TYPES = {
     heroSub: '활동 희망 지역과 평소 기록하는 방식을 알려주시면<br>확인 후 순차적으로 연락드립니다.',
     guide: '남겨주시면, 순서대로 빠르게 확인합니다.'
   },
+  coaching: {
+    heroTitle: '1:1 코칭 문의',
+    heroSub: '배우고 싶은 분야와 지금 활용 수준을 알려주시면<br>목적에 맞는 커리큘럼과 일정을 안내드립니다.',
+    guide: '내 사업과 업무에서 배우고 싶은 것을 알려주세요.'
+  },
   package: {
     heroTitle: 'AI 검색 풀패키지 상담',
     heroSub: '업종과 지금 운영 중인 채널을 알려주시면<br>현황부터 확인하고 안내드립니다.',
     guide: '업종과 지금 상태부터 확인하겠습니다.'
   }
 };
+
+document.querySelectorAll('.opt-group input').forEach(function (i) {
+  i.addEventListener('change', function () { i.closest('.opt-group').classList.remove('err'); });
+});
+
+document.querySelectorAll('.consent input').forEach(function (i) {
+  i.addEventListener('change', function () { i.closest('.consent').classList.remove('err'); });
+});
+
+function buildFormData(form) {
+  var fd = new FormData(form);
+  var names = {};
+  form.querySelectorAll('input[data-join]').forEach(function (i) { names[i.name] = true; });
+  Object.keys(names).forEach(function (n) {
+    var vals = Array.prototype.map.call(form.querySelectorAll('input[name="' + n + '"]:checked'), function (i) { return i.value; });
+    fd.delete(n);
+    fd.append(n, vals.join(', '));
+  });
+  return fd;
+}
 
 (function () {
   var typeChooser = document.getElementById('typeChooser');
@@ -530,7 +628,24 @@ var CONTACT_TYPES = {
       e.preventDefault();
       var fields = this.querySelectorAll('[required]');
       var valid = true;
-      fields.forEach(function (f) { f.style.borderColor = ''; if (!f.value.trim()) { f.style.borderColor = '#FF6B6B'; valid = false; } });
+      fields.forEach(function (f) {
+        if (f.type === 'checkbox') {
+          var box = f.closest('.consent');
+          if (box) box.classList.toggle('err', !f.checked);
+          if (!f.checked) valid = false;
+          return;
+        }
+        f.style.borderColor = '';
+        if (!f.value.trim()) { f.style.borderColor = '#FF6B6B'; valid = false; }
+      });
+      var needed = (this.dataset.need || '').split(',').filter(Boolean);
+      var formEl = this;
+      needed.forEach(function (n) {
+        var grp = formEl.querySelector('.opt-group[data-name="' + n + '"]');
+        var ok = formEl.querySelector('input[name="' + n + '"]:checked');
+        if (grp) grp.classList.toggle('err', !ok);
+        if (!ok) valid = false;
+      });
       if (!valid) return;
 
       var btn = this.querySelector('.submit-btn');
@@ -541,7 +656,7 @@ var CONTACT_TYPES = {
       try {
         var res = await fetch('https://formspree.io/f/xojojwog', {
           method: 'POST',
-          body: new FormData(this),
+          body: buildFormData(this),
           headers: { 'Accept': 'application/json' }
         });
         if (res.ok) {

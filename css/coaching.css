@@ -1,0 +1,77 @@
+/* 1:1 코칭 전용 스타일 — style.css 토큰만 사용 (캐시 버전 영향 없음) */
+
+/* 선언문 */
+.coach-lead { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: start; }
+.coach-lead-big { font-size: clamp(2.2rem, 4vw, 3.6rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.12; word-break: keep-all; }
+.coach-lead-big em { font-style: normal; color: var(--purple); }
+.coach-points { list-style: none; margin-top: 8px; }
+.coach-points li { display: grid; grid-template-columns: 44px 1fr; gap: 8px; padding: 20px 0; border-top: 1px solid var(--line); }
+.coach-points li:last-child { border-bottom: 1px solid var(--line); }
+.coach-points .n { font-family: var(--font-en); font-size: .85rem; font-weight: 700; color: var(--purple); padding-top: 3px; }
+.coach-points strong { display: block; font-size: 1.02rem; font-weight: 800; margin-bottom: 4px; word-break: keep-all; }
+.coach-points span.d { font-size: .9rem; color: var(--t-soft); line-height: 1.65; word-break: keep-all; }
+
+/* 교육 분야 */
+.coach-fields { border-top: 1px solid var(--black); }
+.coach-field { display: grid; grid-template-columns: 90px 1fr 1.1fr; gap: 40px; padding: 44px 0; border-bottom: 1px solid var(--line); }
+.coach-field-num { font-family: var(--font-en); font-size: clamp(1.8rem, 2.6vw, 2.4rem); font-weight: 800; color: var(--purple); letter-spacing: -.02em; line-height: 1; }
+.coach-field-title { font-size: clamp(1.3rem, 2vw, 1.7rem); font-weight: 800; letter-spacing: -.02em; margin-bottom: 10px; word-break: keep-all; }
+.coach-field-tag { font-size: 1rem; color: var(--t-soft); line-height: 1.6; word-break: keep-all; }
+.coach-field-for { margin-top: 22px; font-size: .84rem; color: var(--t-soft); word-break: keep-all; }
+.coach-field-for b { font-family: var(--font-en); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--t-muted); margin-right: 10px; font-weight: 700; }
+.coach-list { list-style: none; }
+.coach-list li { position: relative; padding: 9px 0 9px 20px; font-size: .92rem; line-height: 1.55; word-break: keep-all; border-bottom: 1px solid var(--line); }
+.coach-list li:last-child { border-bottom: none; }
+.coach-list li::before { content: ''; position: absolute; left: 0; top: 19px; width: 8px; height: 2px; background: var(--purple); }
+.coach-combo { margin-top: 28px; font-size: .95rem; color: var(--t-soft); word-break: keep-all; }
+.coach-combo strong { color: var(--black); }
+
+/* 교육비 */
+.coach-prices { border-top: 1px solid var(--black); }
+.coach-price { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: baseline; padding: 36px 0; border-bottom: 1px solid var(--line); }
+.coach-price-name { font-size: 1.15rem; font-weight: 800; margin-bottom: 8px; word-break: keep-all; }
+.coach-price-desc { font-size: .9rem; color: var(--t-soft); line-height: 1.65; word-break: keep-all; }
+.coach-price-amt { font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+.coach-price-amt .u { font-size: .95rem; font-weight: 600; color: var(--t-muted); margin-left: 6px; letter-spacing: 0; }
+.coach-price-amt.ask { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
+.coach-price-link { display: inline-block; margin-top: 12px; font-size: .85rem; font-weight: 700; }
+.coach-price-link:hover { opacity: .6; }
+.coach-notes { margin-top: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; list-style: none; }
+.coach-notes li { position: relative; padding: 10px 0 10px 18px; font-size: .88rem; color: var(--t-soft); border-bottom: 1px solid var(--line); word-break: keep-all; }
+.coach-notes li::before { content: ''; position: absolute; left: 0; top: 20px; width: 5px; height: 5px; border-radius: 50%; background: var(--purple); }
+.coach-value { margin-top: 36px; font-size: 1.05rem; font-weight: 700; line-height: 1.6; word-break: keep-all; max-width: 640px; }
+
+/* 문의 폼 — 체크박스/라디오 */
+.opt-group { display: flex; flex-wrap: wrap; gap: 10px; padding: 2px; border-radius: 8px; border: 1.5px solid transparent; }
+.opt-group label.pick { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 11px 16px; border: 1.5px solid var(--line); border-radius: 100px; font-size: .86rem; font-weight: 600; cursor: pointer; background: var(--white); }
+.opt-group label.pick input { width: 16px; height: 16px; margin: 0; padding: 0; accent-color: var(--purple); flex-shrink: 0; }
+.opt-group label.pick:has(input:checked) { border-color: var(--purple); background: rgba(123,97,255,.06); }
+.opt-group.err { border-color: #FF6B6B; }
+@media (min-width: 1025px) { .type-chooser { grid-template-columns: repeat(5, 1fr); } }
+
+@media (max-width: 860px) {
+  .coach-lead { grid-template-columns: 1fr; gap: 32px; }
+  .coach-field { grid-template-columns: 1fr; gap: 14px; padding: 36px 0; }
+  .coach-price { grid-template-columns: 1fr; gap: 12px; }
+  .coach-notes { grid-template-columns: 1fr; }
+}
+
+/* 개인정보처리방침 */
+.policy h2 { font-size: 1.15rem; font-weight: 800; letter-spacing: -.02em; margin: 44px 0 14px; padding-top: 28px; border-top: 1px solid var(--line); }
+.policy h2:first-child { margin-top: 0; border-top: none; padding-top: 0; }
+.policy p, .policy li { font-size: .92rem; color: var(--t-soft); line-height: 1.8; word-break: keep-all; }
+.policy p { margin-bottom: 12px; }
+.policy ul { list-style: none; margin: 0 0 12px; }
+.policy li { position: relative; padding: 4px 0 4px 18px; }
+.policy li::before { content: ''; position: absolute; left: 0; top: 14px; width: 5px; height: 5px; border-radius: 50%; background: var(--purple); }
+.policy strong { color: var(--black); }
+.policy-date { margin-top: 36px; font-weight: 700; color: var(--black) !important; }
+
+/* 문의 양식 개인정보 동의 */
+.consent { margin: 22px 0 6px; padding: 16px 16px 14px; background: var(--white); border: 1.5px solid var(--line); border-radius: 8px; }
+.consent.err { border-color: #FF6B6B; }
+.consent label.consent-row { display: flex; align-items: flex-start; gap: 10px; margin: 0; font-size: .88rem; font-weight: 700; cursor: pointer; }
+.consent label.consent-row input { width: 18px; height: 18px; margin: 2px 0 0; padding: 0; flex-shrink: 0; accent-color: var(--purple); }
+.consent label.consent-row em { font-style: normal; color: var(--purple); }
+.consent-detail { margin-top: 10px; padding-left: 28px; font-size: .78rem; line-height: 1.7; color: var(--t-soft); word-break: keep-all; }
+.consent-detail a { text-decoration: underline; font-weight: 700; color: var(--black); }
